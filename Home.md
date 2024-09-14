@@ -2,19 +2,21 @@
 Welcome to the RecipeHub wiki! This is the official documentation for the RecipeHub recipe-sharing platform. Here, you'll find an overview of the project, how to get started, the current status, and guidelines for contributing.
 
 Table of Contents
-* [Introduction](https://github.com/TajwarSaiyeed/recipehub-recipe-sharing-platform/wiki/_new#introduction)
-* [Features](https://github.com/TajwarSaiyeed/recipehub-recipe-sharing-platform/wiki/_new#features)
-* [Technology Stack](https://github.com/TajwarSaiyeed/recipehub-recipe-sharing-platform/wiki/_new#technology-stack)
-* [Installation & Setup](https://github.com/TajwarSaiyeed/recipehub-recipe-sharing-platform/wiki/_new#installation--setup)
-* [Folder Structure](https://github.com/TajwarSaiyeed/recipehub-recipe-sharing-platform/wiki/_new#folder-structure)
-* [API Documentation](https://github.com/TajwarSaiyeed/recipehub-recipe-sharing-platform/wiki/_new#api-documentation)
-* [Roadmap](https://github.com/TajwarSaiyeed/recipehub-recipe-sharing-platform/wiki/_new#roadmap)
-* [Contributing](https://github.com/TajwarSaiyeed/recipehub-recipe-sharing-platform/wiki/_new#contributing)
 
-# Introduction
+* [Introduction](#introduction)
+* [Features](#features)
+* [Technology Stack](#technology-stack)
+* [Installation & Setup](#installation_setup)
+* [Folder Structure](#folder-structure)
+* [API Documentation](#api-documentation)
+* [Roadmap](#roadmap)
+* [Contributing](#contributing)
+
+# Introduction <a name = "introduction"></a>
+
 RecipeHub is a platform where users can share and explore recipes. Whether you are a professional chef or just a home cook, RecipeHub offers a user-friendly experience to create, discover, and share culinary masterpieces. The platform supports features like image uploads, recipe categorization, and user interaction through ratings and comments.
 
-# Features
+# Features <a name = "features"></a>
 
 * User authentication (sign up, log in)
 * Add, update, and delete recipes
@@ -24,7 +26,7 @@ RecipeHub is a platform where users can share and explore recipes. Whether you a
 * Rating and commenting on recipes
 * Search functionality to find recipes by name, category, or tags
 
-# Technology Stack
+# Technology Stack <a name = "tech_stack"></a>
 
 * Frontend: Next.js, React, TypeScript
 * Backend: Node.js, Prisma, PostgreSQL
@@ -34,23 +36,27 @@ RecipeHub is a platform where users can share and explore recipes. Whether you a
 * UI Components: Tailwind CSS, Radix UI
 * Deployment: Vercel
 
-# Installation & Setup
+# Installation & Setup  <a name = "installation_setup"></a>
 
 ## Prerequisites
+
 Ensure you have the following installed:
 
 * Node.js (v16+)
 * PostgreSQL
 * Supabase account (for image hosting)
 
-# Steps
+# Steps to run the project
 
 ### 1. Clone the repository:
+
 ```
 git clone https://github.com/TajwarSaiyeed/recipehub-recipe-sharing-platform.git
 cd recipehub-recipe-sharing-platform
 ```
+
 ### 2. Install dependencies:
+
 ```
 npm install
 ```
@@ -73,7 +79,8 @@ npm run dev
 
 ### 5. Open the app at http://localhost:3000.
 
-# Folder Structure
+# Folder Structure <a name = "folder-structure"></a>
+
 ```
 .
 ├── components      # Reusable UI components
@@ -85,13 +92,13 @@ npm run dev
 └── README.md       # Project overview and instructions
 ```
 
-# API Documentation
+# API Documentation <a name = "api-documentation"></a>
 
 ```
 Pending ....
 ```
 
-# Roadmap
+# Roadmap <a name = "roadmap"></a>
 
 1. Implement basic recipe CRUD operations
 1. Add authentication with NextAuth.js
@@ -103,7 +110,7 @@ Pending ....
 
 ***
 
-# Contributing
+# Contributing <a name = "contributing"></a>
 
 We welcome contributions! Please follow these steps:
 
